@@ -1,0 +1,390 @@
+{
+ "also": [
+  {
+   "n": 14,
+   "text": "London Cyber incident shuts benefits sites"
+  },
+  {
+   "n": 15,
+   "text": "Paris Q3 output revised down to −0.2%"
+  },
+  {
+   "n": 16,
+   "text": "Trump welcomes Putin to Miami G20"
+  },
+  {
+   "n": 17,
+   "text": "Wall Street posts best week of the year"
+  },
+  {
+   "n": 18,
+   "text": "US goods deficit hits record $149.5bn"
+  },
+  {
+   "n": 19,
+   "text": "Norse Atlantic files for bankruptcy"
+  },
+  {
+   "n": 20,
+   "text": "Zelenskyy: Putin \"can't be a friend\""
+  },
+  {
+   "n": 21,
+   "text": "IRGC: two tankers hit Hormuz mines — CLAIM"
+  },
+  {
+   "n": 22,
+   "text": "Houthi strike kills worker at Saudi refinery"
+  },
+  {
+   "n": 23,
+   "text": "Kuwait summons Iran envoy over drone deaths"
+  },
+  {
+   "n": 24,
+   "text": "Hamas chief's son survives Israeli strike"
+  },
+  {
+   "n": 25,
+   "text": "Lebanon seeks to keep UN peacekeepers"
+  },
+  {
+   "n": 26,
+   "text": "Brazil jobless rate matches record low 5.1%"
+  },
+  {
+   "n": 27,
+   "text": "Hackers breach US Air Force Cloud One"
+  },
+  {
+   "n": 28,
+   "text": "SAP confirms GitHub security incident"
+  },
+  {
+   "n": 29,
+   "text": "Banned Nvidia chips found in Shanghai"
+  },
+  {
+   "n": 30,
+   "text": "Black Friday online sales hit $9.7bn"
+  },
+  {
+   "n": 31,
+   "text": "India gives Nepal $1.6bn flood aid"
+  },
+  {
+   "n": 32,
+   "text": "Australia off track on climate targets"
+  },
+  {
+   "n": 33,
+   "text": "Nottingham Forest 3–2 Chelsea"
+  },
+  {
+   "n": 34,
+   "text": "Venezuela to repeal opposition-barring law"
+  },
+  {
+   "n": 35,
+   "text": "Russian Libya convoy turns back"
+  },
+  {
+   "n": 36,
+   "text": "Canberra sanctions over Iran-backed arson"
+  },
+  {
+   "n": 37,
+   "text": "Hanoi: Indonesia gets a CPTPP entry path"
+  }
+ ],
+ "date_check": "Left out, from an earlier day:  Kuwait drone deaths Thu 26  •  EU budget summit failure Thu 26  •  US storm outages Thu 26  •  Niger Sanam attack Thu 26  •  Ibiza tanker Thu 26",
+ "fields": 19,
+ "numbers": [
+  [
+   "65 of 130",
+   "coalition seats; 66 needed"
+  ],
+  [
+   "+4.2%",
+   "CSI 300 in one day"
+  ],
+  [
+   "155",
+   "drones fired; 110 downed"
+  ],
+  [
+   "€556bn",
+   "Germany's 2027 budget"
+  ],
+  [
+   "16",
+   "hunger hotspots, up from 13"
+  ]
+ ],
+ "region_pills": [
+  [
+   "EUROPE",
+   7,
+   [
+    15,
+    42,
+    74
+   ]
+  ],
+  [
+   "E. EUROPE",
+   3,
+   [
+    0,
+    90,
+    140
+   ]
+  ],
+  [
+   "MIDDLE EAST",
+   6,
+   [
+    178,
+    34,
+    34
+   ]
+  ],
+  [
+   "AFRICA",
+   3,
+   [
+    120,
+    90,
+    20
+   ]
+  ],
+  [
+   "SOUTH ASIA",
+   2,
+   [
+    200,
+    120,
+    20
+   ]
+  ],
+  [
+   "EAST ASIA",
+   4,
+   [
+    0,
+    120,
+    120
+   ]
+  ],
+  [
+   "SE ASIA",
+   1,
+   [
+    90,
+    140,
+    60
+   ]
+  ],
+  [
+   "OCEANIA",
+   3,
+   [
+    60,
+    90,
+    160
+   ]
+  ],
+  [
+   "N. AMERICA",
+   4,
+   [
+    90,
+    60,
+    140
+   ]
+  ],
+  [
+   "LATIN AMERICA",
+   3,
+   [
+    180,
+    120,
+    40
+   ]
+  ],
+  [
+   "WORLD",
+   1,
+   [
+    80,
+    80,
+    80
+   ]
+  ]
+ ],
+ "regions": 11,
+ "sources_line": "Sources (27 Nov reports): Reuters, AP, AFP, Al Jazeera, CENTCOM, GOV.UK, Kyiv Independent, Xinhua, FAO/WFP, INSEE, RNZ, CNN. Original vector art & map. No speculation shown as fact. All 37 stories: Fri 27 Nov 2026, UTC. Drawn scenes, not photos.",
+ "stories": [
+  {
+   "conf": "OFFICIAL",
+   "detail": "A strike hit the stern of the Pacific Archer; its crew is unharmed.",
+   "headline": "US says it disabled a blockade runner",
+   "ill": "ship",
+   "kicker": "GULF OF OMAN  •  IRAN WAR",
+   "n": 1,
+   "source": "US Central Command  •  AP  •  DW",
+   "stat": "",
+   "why": "6th ship disabled since July"
+  },
+  {
+   "conf": "OFFICIAL",
+   "detail": "A State Council pledge lifts the CSI 300 4.2%, its best day since October 2024.",
+   "headline": "Beijing's pledge sends Chinese shares soaring",
+   "ill": "chart",
+   "kicker": "SHANGHAI  •  MARKETS",
+   "n": 2,
+   "source": "State Council via Xinhua  •  CNBC",
+   "stat": "CSI 300 +4.2%",
+   "why": "Beijing backs its market"
+  },
+  {
+   "conf": "OFFICIAL",
+   "detail": "National, ACT and NZ First hold 65 of 130 seats; the Opportunity Party's 7 MPs decide.",
+   "headline": "Final count leaves Luxon one seat short",
+   "ill": "parliament",
+   "kicker": "WELLINGTON  •  ELECTION",
+   "n": 3,
+   "source": "Electoral Commission  •  RNZ  •  BBC",
+   "stat": "65 OF 130",
+   "why": "Another vote is possible"
+  },
+  {
+   "conf": "OFFICIAL",
+   "detail": "110 of 155 downed; 27 sites hit across Ukraine.",
+   "headline": "Russian drones hit rail and power",
+   "ill": "drones",
+   "kicker": "UKRAINE  •  WAR",
+   "n": 4,
+   "source": "Ukrainian Air Force  •  Ukrinform",
+   "stat": "155 DRONES"
+  },
+  {
+   "conf": "OFFICIAL",
+   "detail": "Nuclear boat Perm is the first with Zircons fitted as standard.",
+   "headline": "Putin commissions a Zircon-armed sub",
+   "ill": "sub",
+   "kicker": "SEVERODVINSK  •  DEFENCE",
+   "n": 5,
+   "source": "Kremlin  •  Al Jazeera",
+   "stat": "PERM"
+  },
+  {
+   "conf": "OFFICIAL",
+   "detail": "Passed 317–260; new borrowing of €210.4bn is second only to 2021's.",
+   "headline": "Germany's parliament backs a €556bn budget",
+   "ill": "building",
+   "kicker": "BERLIN  •  BUDGET",
+   "n": 6,
+   "source": "Bundestag  •  Euronews  •  DW",
+   "stat": "317–260"
+  },
+  {
+   "conf": "OFFICIAL",
+   "detail": "Paul Mackenzie is guilty of manslaughter in 123 deaths.",
+   "headline": "Starvation-cult pastor convicted in Kenya",
+   "ill": "gavel",
+   "kicker": "MOMBASA  •  JUSTICE",
+   "n": 7,
+   "source": "Mombasa court  •  BBC  •  Al Jazeera",
+   "stat": "GUILTY"
+  },
+  {
+   "conf": "OFFICIAL",
+   "detail": "Quebec's religious-symbol ban for some public staff stands.",
+   "headline": "Canada's top court upholds most of Bill 21",
+   "ill": "court",
+   "kicker": "OTTAWA  •  RIGHTS",
+   "n": 8,
+   "source": "Supreme Court of Canada  •  CBC",
+   "stat": "UPHELD"
+  },
+  {
+   "conf": "OFFICIAL",
+   "detail": "Gravest in Sudan, South Sudan, Somalia, N. Nigeria, Yemen.",
+   "headline": "Hunger set to deepen in 16 hotspots, UN says",
+   "ill": "bowl",
+   "kicker": "ROME  •  HUNGER",
+   "n": 9,
+   "source": "FAO  •  WFP  •  CBC",
+   "stat": "16 HOTSPOTS"
+  },
+  {
+   "conf": "REPORTED",
+   "detail": "MSF calls it a direct hit; Israel says the two were Hamas fighters.",
+   "headline": "Strike on Gaza MSF clinic kills 2 staff",
+   "ill": "clinic",
+   "kicker": "GAZA CITY  •  WAR",
+   "n": 10,
+   "source": "MSF  •  Israeli military  •  BBC",
+   "stat": "MSF CLINIC HIT"
+  },
+  {
+   "conf": "REPORTED",
+   "detail": "Lok Sabha seats would rise by half, with a 33% quota for women.",
+   "headline": "India's cabinet backs a 50% bigger parliament",
+   "ill": "parliament",
+   "kicker": "NEW DELHI  •  POLITICS",
+   "n": 11,
+   "source": "The Hindu  •  Reuters",
+   "stat": "+50% SEATS"
+  },
+  {
+   "conf": "OFFICIAL",
+   "detail": "His short programme beats Nathan Chen's 113.97 from 2022.",
+   "headline": "Malin skates to a world-record 114.81",
+   "ill": "skater",
+   "kicker": "TOKYO  •  SPORT",
+   "n": 12,
+   "source": "ISU  •  Japan Times",
+   "stat": "114.81"
+  },
+  {
+   "conf": "ON RECORD",
+   "detail": "Sheinbaum: lies mean coordination, not subordination.",
+   "headline": "Mexico protests a US tip line on cartels",
+   "ill": "flags",
+   "kicker": "MEXICO CITY  •  DIPLOMACY",
+   "n": 13,
+   "source": "Mexican presidency  •  Al Jazeera",
+   "stat": "FORMAL PROTEST"
+  }
+ ],
+ "subhead": "US says it disabled a blockade runner  •  Chinese shares soar  •  New Zealand's coalition falls a seat short",
+ "timeline": [
+  [
+   "01:00",
+   "NZ final count"
+  ],
+  [
+   "07:00",
+   "Shanghai close"
+  ],
+  [
+   "08:34",
+   "UK benefits outage"
+  ],
+  [
+   "11:35",
+   "Malin record"
+  ],
+  [
+   "17:22",
+   "US reports ship strike"
+  ],
+  [
+   "18:00",
+   "Wall St close"
+  ]
+ ],
+ "total_stories": 37
+}
